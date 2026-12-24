@@ -1,27 +1,27 @@
-# Katalog Tim Liga Inggris Android
+# Android Premier League Team Catalog
 
-Aplikasi Android yang menampilkan tim English Premier League dari TheSportsDB. Pengguna dapat menyimpan tim favorit secara lokal.
+An Android app that shows English Premier League teams from TheSportsDB. Users can save favorite teams locally.
 
-## Fitur
+## Features
 
-- Halaman masuk dengan sesi yang disimpan melalui SharedPreferences
-- Daftar dan detail tim
-- Daftar tim favorit yang tersimpan di perangkat
+- Login page with a session stored in SharedPreferences
+- Team list and details
+- Favorite teams saved on the device
 
-## Teknologi
+## Tech Stack
 
 - Java (Android, compileSdk 30)
-- Android Networking untuk mengakses API
-- Realm untuk penyimpanan lokal
-- Glide dan Picasso untuk memuat gambar
+- Android Networking for API access
+- Realm for local storage
+- Glide and Picasso for image loading
 
-## Cara Menjalankan
+## Getting Started
 
-1. Buka folder repositori dengan Android Studio.
-2. Tunggu sinkronisasi Gradle selesai.
-3. Jalankan pada emulator atau perangkat Android.
+1. Open the repository folder in Android Studio.
+2. Wait for the Gradle sync to finish.
+3. Run it on an emulator or Android device.
 
-## Catatan
+## Notes
 
-- Proses masuk hanya simulasi dan tidak terhubung ke server.
-- Aplikasi memerlukan koneksi internet.
+- Login is only a simulation and is not connected to a server.
+- The app requires an internet connection.
